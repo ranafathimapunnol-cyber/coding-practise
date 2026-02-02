@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Creative JS Loops Playground</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: #e5e7eb;
+      padding: 30px;
+    }
+    h1 {
+      color: #38bdf8;
+    }
+    p {
+      color: #94a3b8;
+    }
+    code {
+      background: #020617;
+      padding: 6px 10px;
+      border-radius: 6px;
+      color: #22c55e;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>🎪 JavaScript Loops Playground</h1>
+  <p>👉 Open <b>Console</b> to see output</p>
+  <p>Right click → Inspect → <code>Console</code></p>
+
+  <script>
+    // ======================================
+    // 🌟 CREATIVE JAVASCRIPT LOOPS PLAYGROUND
+    // ======================================
+
+    console.log("🌟 Welcome to the JavaScript Loop Carnival 🎪\n");
+
+    // 🎯 LEVEL 1: FOR LOOP
+    console.log("🎯 Level 1: FOR Loop Countdown");
+    for (let i = 5; i >= 1; i--) {
+      console.log("⏳ Countdown:", i);
+    }
+    console.log("🚀 Blast off!\n");
+
+    // 🏃 LEVEL 2: WHILE LOOP
+    console.log("🏃 Level 2: While Loop Running");
+    let steps = 1;
+    while (steps <= 5) {
+      console.log("👟 Step number", steps);
+      steps++;
+    }
+    console.log("🏁 Finished the race!\n");
+
+    // 🎁 LEVEL 3: DO...WHILE
+    console.log("🎁 Level 3: Do...While Surprise");
+    let surprise = 1;
+    do {
+      console.log("🎉 Surprise opened!", surprise);
+      surprise++;
+    } while (surprise <= 3);
+    console.log("✨ Surprise over!\n");
+
+    // 🍎 LEVEL 4: FOR LOOP + ARRAY
+    console.log("🍎 Level 4: Fruit Basket");
+    let fruits = ["🍎 Apple", "🍌 Banana", "🥭 Mango", "🍓 Strawberry"];
+    for (let i = 0; i < fruits.length; i++) {
+      console.log("🧺", fruits[i]);
+    }
+    console.log("");
+
+    // 🎒 LEVEL 5: FOR...OF
+    console.log("🎒 Level 5: Bag Items");
+    let bag = ["📘 Book", "✏️ Pencil", "📱 Phone"];
+    for (let item of bag) {
+      console.log("➡️", item);
+    }
+    console.log("");
+
+    // 🧑 LEVEL 6: FOR...IN
+    console.log("🧑 Level 6: Student Profile");
+    let student = {
+      name: "Rana",
+      age: 21,
+      course: "JavaScript"
+    };
+    for (let key in student) {
+      console.log("🔑", key, ":", student[key]);
+    }
+    console.log("");
+
+    // 🚦 LEVEL 7: BREAK
+    console.log("🚦 Level 7: Traffic Signal");
+    for (let i = 1; i <= 5; i++) {
+      if (i === 3) {
+        console.log("🛑 Red Light! STOP");
+        break;
+      }
+      console.log("🟢 Moving at signal", i);
+    }
+    console.log("");
+
+    // 🏃 LEVEL 8: CONTINUE
+    console.log("🏃 Level 8: Obstacle Course");
+    for (let i = 1; i <= 5; i++) {
+      if (i === 3) {
+        console.log("⚠️ Obstacle skipped!");
+        continue;
+      }
+      console.log("✅ Crossed position", i);
+    }
+    console.log("");
+
+    // 🧩 LEVEL 9: NESTED LOOP
+    console.log("🧩 Level 9: Game Grid");
+    for (let row = 1; row <= 3; row++) {
+      for (let col = 1; col <= 3; col++) {
+        console.log("🎮 Cell:", row, col);
+      }
+    }
+    console.log("");
+
+    // 💰 LEVEL 10: SUM USING LOOP
+    console.log("💰 Level 10: Wallet Balance");
+    let money = [100, 250, 50, 200];
+    let total = 0;
+    for (let cash of money) {
+      total += cash;
+    }
+    console.log("💵 Total Balance = ₹", total);
+    console.log("");
+
+    // 🔁 LEVEL 11: STRING REVERSE
+    console.log("🔁 Level 11: Reverse String");
+    let text = "JavaScript";
+    let reversed = "";
+    for (let i = text.length - 1; i >= 0; i--) {
+      reversed += text[i];
+    }
+    console.log("Original:", text);
+    console.log(reversed);
+
+    console.log("\n🏆 Loop Carnival Completed 🎉");
+  </script>
+</body>
+</html>
